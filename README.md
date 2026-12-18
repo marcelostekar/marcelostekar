@@ -9,6 +9,8 @@
 - [spf-dmarc-generators](https://github.com/marcelostekar/spf-dmarc-generators): SPF/DMARC builders and checker in dependency-free JavaScript.
 - [site-audit-report](https://github.com/marcelostekar/site-audit-report): passive website health report in standard-library Python.
 - [n8n-workflow-samples](https://github.com/marcelostekar/n8n-workflow-samples): importable n8n workflows with AI steps (lead pipeline, invoice extractor).
+- [local-business-site-generator](https://github.com/marcelostekar/local-business-site-generator): one-page local business site generator with SEO and structured data.
+- [social-content-automation](https://github.com/marcelostekar/social-content-automation): multi-network, bilingual content calendar and publishing panel.
 - [wordpress-backup-restore](https://github.com/marcelostekar/wordpress-backup-restore): tested backup and restore for Dockerized WordPress.
 
 ## Links
