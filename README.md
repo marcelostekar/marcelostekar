@@ -8,6 +8,7 @@
 - [nexo-free-tools](https://github.com/marcelostekar/nexo-free-tools): UTM builder, email signature generator and automation ROI calculator (single-file apps, tested).
 - [spf-dmarc-generators](https://github.com/marcelostekar/spf-dmarc-generators): SPF/DMARC builders and checker in dependency-free JavaScript.
 - [site-audit-report](https://github.com/marcelostekar/site-audit-report): passive website health report in standard-library Python.
+- [n8n-workflow-samples](https://github.com/marcelostekar/n8n-workflow-samples): importable n8n workflows with AI steps (lead pipeline, invoice extractor).
 - [wordpress-backup-restore](https://github.com/marcelostekar/wordpress-backup-restore): tested backup and restore for Dockerized WordPress.
 
 ## Links
