@@ -13,6 +13,8 @@
 - [social-content-automation](https://github.com/marcelostekar/social-content-automation): multi-network, bilingual content calendar and publishing panel.
 - [wordpress-backup-restore](https://github.com/marcelostekar/wordpress-backup-restore): tested backup and restore for Dockerized WordPress.
 
+- [apify-actors-nexo](https://github.com/marcelostekar/apify-actors-nexo): Python actors for Apify: bulk SSL certificate expiry, DNS records export with SPF/DMARC hints, and an email-header analyzer (tested, MIT). *(to be published)*
+
 ## Links
 - Nexo Audit: https://nexoaudit.com
 - Free tools: https://tools.nexoaudit.com
